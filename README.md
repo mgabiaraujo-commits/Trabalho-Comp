@@ -30,3 +30,7 @@ Entre os casos explorados na análise comparativa estão:
 * **Recuperações lentas ou desfasadas:** Em episódios como **EUA 2007**, **Reino Unido 2007**, **1974**, **1991**, **Japão 1997** e **2008**, o desemprego e/ou o investimento apresentam trajetórias prolongadas de ajuste ou recuperação incompleta dentro da janela de sete anos[cite: 177, 179, 180, 181, 188, 193].
 * **Episódios de expansão ou desequilíbrio setorial:** Em **EUA 1984**, o produto, o consumo e o emprego avançam na janela, enquanto o foco negativo recai sobre o aprofundamento do déficit na exportação líquida e o recuo tardio do investimento[cite: 176].
 * **Limitações históricas de dados:** Em crises mais antigas ou em séries com cobertura parcial (como **Japão 1871** ou **Portugal 1890**), vários indicadores aparecem como *"Dados Insuficientes"*, exigindo cautela na comparação direta com períodos recentes[cite: 182, 189].
+
+## Referência
+Òscar Jordà, Moritz Schularick, and Alan M. Taylor. 2017. “Macrofinancial History and the New Business Cycle Facts.” in NBER Macroeconomics Annual 2016, volume 31, edited by Martin Eichenbaum and Jonathan A. Parker. Chicago: University of Chicago Press.
+
